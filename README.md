@@ -11,3 +11,7 @@
 вводим
 
 <img width="495" height="509" alt="{92727718-4BEC-459C-970F-C4AC36E770B1}" src="https://github.com/user-attachments/assets/1df665f6-09de-49a8-9a66-bb0ea5ecaa0c" />
+
+Взлом файла прыгнули в нужную ветку и все збс
+
+<img width="715" height="444" alt="image" src="https://github.com/user-attachments/assets/8d327b01-4e0d-4f2e-94ac-a3868110085c" />
